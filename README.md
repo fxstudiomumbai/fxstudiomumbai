@@ -2,6 +2,12 @@
 
 I build interactive storyboards in HTML, CSS and JavaScript to test the pacing of short films before production.
 
+## Turncheck · Claude API tool call inspector
+
+Find missing, duplicated or misplaced tool results in Claude Messages API requests. Try the built-in examples or check your own JSON locally in the browser. No API key required.
+
+[Open Turncheck](https://fxstudiomumbai.github.io/turncheck/) · [Source code and CLI](https://github.com/fxstudiomumbai/turncheck)
+
 ## Still Here at 1:26 AM
 
 Mira needs help after midnight. Six shots follow her from the first sign of trouble to a fix over WhatsApp.
