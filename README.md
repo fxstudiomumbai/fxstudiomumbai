@@ -15,3 +15,9 @@ Try jumping to the macro shot at 00:14. The storyboard pairs each frame with cam
 Explore simulated routes on a Three.js globe. Pick a city pair or take an eight-stop world tour. The standalone version runs offline.
 
 [Browse the source and setup guide](https://github.com/fxstudiomumbai/fxstudiomumbai/tree/main/skyroute-3d) · [Download the HTML app](https://github.com/fxstudiomumbai/fxstudiomumbai/raw/refs/heads/main/skyroute-3d/Flight-Map.html)
+
+## PC Guardian · Local maintenance dashboard
+
+Explore disk usage, duplicate files and background processes with simulated data or a read-only local agent. Optional changes require confirmation in the terminal.
+
+[Source, setup and safety tests](https://github.com/fxstudiomumbai/fxstudiomumbai/tree/main/pc-guardian) · [Download the demo](https://github.com/fxstudiomumbai/fxstudiomumbai/raw/refs/heads/main/pc-guardian/PC-Guardian.html)
