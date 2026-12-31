@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+        body {
+            font-family: "Adobe Clean", system-ui, -apple-system, sans-serif;
+            padding: 16px;
+            color: #E2E2E2;
+            background-color: #262626;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            box-sizing: border-box;
+            height: 100vh;
+        }
+        h2 {
+            font-size: 14px;
+            font-weight: bold;
+            margin: 0 0 4px 0;
+            color: #FFFFFF;
+        }
+        p {
+            font-size: 11px;
+            color: #B0B0B0;
+            margin: 0 0 12px 0;
+            line-height: 1.4;
+        }
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        label {
+            font-size: 11px;
+            font-weight: 600;
+            color: #B0B0B0;
+        }
+        sp-textfield {
+            width: 100%;
+            margin-bottom: 12px;
+        }
+        sp-button {
+            width: 100%;
+        }
+        .status-box {
+            margin-top: 16px;
+            padding: 10px;
+            border-radius: 4px;
+            background-color: #1F1F1F;
+            border: 1px solid #333333;
+            font-size: 11px;
+            color: #B0B0B0;
+            line-height: 1.4;
+            min-height: 48px;
+            box-sizing: border-box;
+            word-wrap: break-word;
+        }
+        .status-success {
+            color: #52C41A;
+            border-color: #274D16;
+            background-color: #162411;
+        }
+        .status-error {
+            color: #FF4D4F;
+            border-color: #5C1D1F;
+            background-color: #2A1215;
+        }
+        .status-info {
+            color: #1890FF;
+            border-color: #10345C;
+            background-color: #0E1D2D;
+        }
+    </style>
+</head>
+<body>
+    <h2>Rough-Cut Builder</h2>
+    <p>Select source clips, then choose their media folder. Sort by file creation date, falling back to modification date.</p>
+    
+    <div class="form-group">
+        <label for="seq-name">Sequence Name</label>
+        <sp-textfield id="seq-name" placeholder="Enter sequence name..."></sp-textfield>
+    </div>
+    
+    <sp-checkbox id="allow-missing">Append undated clips by name</sp-checkbox>
+    <sp-button id="btn-assemble" variant="accent">Assemble Selection</sp-button>
+    
+    <div class="status-box" id="status-box">
+        Use one folder. Subfolders are excluded. Undated clips stop assembly unless enabled above.
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

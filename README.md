@@ -21,3 +21,9 @@ Explore simulated routes on a Three.js globe. Pick a city pair or take an eight-
 Explore disk usage, duplicate files and background processes with simulated data or a read-only local agent. Optional changes require confirmation in the terminal.
 
 [Source, setup and safety tests](https://github.com/fxstudiomumbai/fxstudiomumbai/tree/main/pc-guardian) · [Download the demo](https://github.com/fxstudiomumbai/fxstudiomumbai/raw/refs/heads/main/pc-guardian/PC-Guardian.html)
+
+## Premiere Pro Rough-Cut Builder
+
+Assemble selected clips into a new sequence using source file dates. Includes a UXP panel and a legacy ExtendScript alternative.
+
+[Source, setup and mock tests](https://github.com/fxstudiomumbai/fxstudiomumbai/tree/main/premiere-rough-cut)
